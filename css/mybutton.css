@@ -25,3 +25,13 @@
 .tag101 p{
     font-weight: bolder;
 }
+body{
+    background-color: blue;
+}
+.box{
+    background-color: white;
+    width: 400px;
+    height: 400px;
+    border: solid;
+    opacity: 0.2;
+}
