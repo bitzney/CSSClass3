@@ -1,0 +1,22 @@
+.btn{
+    background-color: rgba(16, 100, 16, 0.642);
+    padding:10px;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.btn:hover{
+    box-shadow: rebeccapurple;
+    background-color: black;
+    color: white;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.8);
+}
+
+#btn1{
+    color: black;
+    
+}
+#btn2{
+    color: orange;
+}
