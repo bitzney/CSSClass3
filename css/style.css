@@ -1,0 +1,39 @@
+#wrapper{
+    width: 100%;
+    margin: auto;
+}
+#leftcolumn{
+    float: left;
+    height: 400px;
+    background-color: blue;
+    width: 27%;
+    margin-right: 5%;
+}
+#centercolumn{
+    float: left;
+    height: 400px;
+    background-color: red;
+    width: 36%;
+}
+#rightcolumn{
+    float: right;
+    height: 400px;
+    background-color: yellow;
+    width: 27%;
+}
+.column{
+    border-radius: 100px;
+    margin-top: 2%;
+}
+.columns{
+    width: 100%;
+    margin: auto;
+}
+.col{
+    width: 21%;
+    height: 100px;
+    float: left;
+    margin-top: 2%;
+    margin-left: 3%;
+    background-color: gold;
+}
