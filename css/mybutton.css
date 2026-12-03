@@ -15,8 +15,13 @@
 
 #btn1{
     color: black;
-    
 }
 #btn2{
     color: orange;
+}
+.tag101{
+    color: red;
+}
+.tag101 p{
+    font-weight: bolder;
 }
